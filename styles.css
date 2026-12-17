@@ -1,0 +1,253 @@
+*{box-sizing: border-box;}
+
+
+body {
+    font-family: "Allura";
+    margin: 0;
+}
+
+header {
+     background-color: #566700;
+}
+
+header span {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #22EEC4;
+}
+
+/* Micronavigation (That's a Word Now) */
+@media only screen and (max-width: 800px) {
+    nav ul {
+        margin: 0rem;
+        padding: 0;
+    }
+    nav a {
+        display: block;
+        text-align: center;
+        padding: 0.8rem;
+        color: #0000FF;
+        text-decoration: none;
+        border-bottom: solid 2px white;
+        font-weight: 700;
+    }
+    nav .active a {
+        background-color: #0000FF;
+        background-image: linear-gradient(to bottom, #22EEC4, #0000FF)
+    }
+
+    nav {
+        background-color: #22EEC4;
+    }
+}
+
+/*LARGE SCREEN NAVIGATION */
+@media only screen and (min-width: 801px) {
+
+nav {
+    background-color: #22EEC4;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    margin: 0;
+    list-style-type: none;
+    padding: 0px;
+}
+
+nav a {
+    padding: .7rem 1rem;
+    display: block;
+    text-decoration: none;
+    color: #0000FF;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+}
+
+nav li a:hover {
+    color: white;
+}
+
+nav li.active a {
+    background-color: #0000FF;
+    color: #22EEC4;
+}
+
+main {
+    padding: 1rem 10px;
+}
+
+main h1 {
+    color: #0000FF;
+}
+
+main h2 {
+    color: #566700;
+}
+
+main p {
+    margin: 0;
+    color: #000;
+}
+
+main ol {
+    padding: 1rem 30px;
+}
+
+/* Hey */
+
+main dl dt {
+    color: #910500;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+main dl dd {
+    color: #000;
+    font-size: 1rem;
+    margin-left: 10px;
+    margin-top: 1rem;
+}
+
+main ul {
+    list-style-type: square;
+}
+
+main ul li {
+    line-height: 125%;
+    margin-bottom: 0.7rem;
+    font-size: 1rem;
+}
+
+main address {
+    font-style: normal;
+    background-color: #22EEC4;
+    padding: .5rem;
+    border-radius: 5px;
+    border: 5px dotted #0000FF;
+}
+
+footer {
+    background-color: #DDDDDD;
+    text-align: left;
+    padding: 1rem 10px;
+}
+
+footer p {
+    margin: 0;
+    font-size: .9rem;
+    font-weight: 700;
+    color: #566700;
+}
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2cap;
+    row-gap: 30px;
+}
+
+div.gallery figure {
+    margin: 0;
+}
+
+div.gallery figcaption {
+    text-align: center;
+    font-size: .8rem;
+    color: #910500;
+}
+
+
+
+
+
+
+
+.myForm fieldset {
+    border: 2px solid #22EEC4;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.myForm legend {
+    color: #22EEC4;
+    font-size: 1rem;
+}
+
+.myForm label {
+    margin: .6rem;
+}
+
+.myForm label, .myForm select, .myForm [type=text], .myForm [type=tel], [type=email], .myForm textarea {
+    display: block;
+}
+
+.myForm [type=text], .myForm [type=tel], [type=email], .myForm select, .myForm textarea {
+    border: solid 1px #0000FF;
+    padding: .3rem;
+    width: 200px;
+    border-radius: .3rem;
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 200;
+}
+
+.myForm textarea {
+    height: 6rem;
+}
+
+.myForm :required {
+    background-color: rgba(156,51,53,0.1);
+}
+
+.myForm [type=submit] {
+    background-color: #22EEC4;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    color: #0000FF;
+    margin:  2rem 3rem 1rem 0.5rem;
+    font-size: large;
+    font-weight: 700;
+}
+
+header, nav, main, footer {
+    max-width: 80rem;
+    margin: 0 auto;
+}
+
+.hero {
+    width: 100%;
+    height: auto;
+}
+
+div.gallery img:hover {
+    box-shadow: 0px 0px 10px #566700;
+}
+
+table.activities {
+    width: 100%;
+    border-collapse: inherit;
+}
+
+table.activities th {
+    background-color: #B2ED1D;
+    color: white;
+    padding: .6rem 2%;
+    text-align: left;
+}
+
+table.activities td {
+    color: #991500;
+    padding: .4rem 2%;
+}
+
+table.activities tr:nth-child(odd) {
+    background-color: #EEE;
+}
+
+table.activities tr:hover {
+    background-color: #DAD;
+}
